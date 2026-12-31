@@ -41,7 +41,7 @@ National Kaohsiung University of Science and Technology (NKUST)
 | Web Development | Full-Stack Development, GitHub Pages, Interactive Frontend Applications |
 | Others | Competitive Programming (APCS, etc.) |
 
-# Out of the 8 programming languages I've learned, Java is easily one of the worst, clunkiest, and most trash languages ever.
+# Out of the 8 programming languages I've learned, Java is easily the worst, clunkiest, and most trash language ever.
 ## Publications
 
 **High School Special Session**  
